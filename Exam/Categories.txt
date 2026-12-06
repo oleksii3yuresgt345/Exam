@@ -1,0 +1,151 @@
+3
+Programming
+3
+ProceduralProgramming
+5
+What is a function?
+3
+Variable
+A named block of code
+Data type
+1
+Which keyword is used to return a value from a function?
+3
+break
+continue
+return
+2
+Which loop is executed at least once?
+3
+do-while
+while
+for
+0
+What is an array?
+3
+A function
+A collection of elements of the same type
+A loop
+1
+Which operator is used to compare two values for equality?
+3
+=
+!=
+==
+2
+OOP
+5
+What is a class in C++?
+3
+A variable
+A template for creating objects
+A loop
+1
+Which access modifier allows access only inside a class?
+3
+private
+public
+protected
+0
+What is an object?
+3
+A function
+A data type
+An instance of a class
+2
+What is inheritance?
+3
+Creating a loop
+Receiving properties and methods from another class
+Deleting an object
+1
+Which symbol is used to access class members through an object?
+3
+->
+::
+.
+2
+dsfsdf
+0
+Administration
+2
+Windows
+5
+What is the purpose of Windows Control Panel?
+3
+To configure system settings
+To write programs
+To create games
+0
+Which tool is used to manage running processes?
+3
+Paint
+Task Manager
+Notepad
+1
+What is the purpose of Windows Update?
+3
+To delete user files
+To change the desktop wallpaper
+To install system updates
+2
+Which file system is commonly used by modern Windows versions?
+3
+NTFS
+FAT12
+EXT4
+0
+What is the purpose of Device Manager?
+3
+To browse websites
+To manage hardware devices and their drivers
+To edit documents
+1
+ComputerComponents
+5
+Which component performs the main calculations of a computer?
+3
+RAM
+Video card
+Processor
+2
+What is RAM used for?
+3
+Temporary storage of data
+Permanent storage of files
+Cooling the processor
+0
+Which component is responsible for displaying images?
+3
+Power supply
+Video card
+Hard drive
+1
+What is the motherboard used for?
+3
+Storing files
+Displaying images
+Connecting computer components
+2
+Which component provides power to the computer?
+3
+Power supply
+Processor
+RAM
+0
+Test
+1
+NewTest
+2
+2+2
+3
+4
+5
+6
+0
+dfsdf
+3
+dsdf
+What
+sdfd
+1

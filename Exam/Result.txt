@@ -1,0 +1,151 @@
+12
+9
+User
+ProceduralProgramming
+Programming
+5
+What is a function?
+1
+Which keyword is used to return a value from a function?
+1
+Which loop is executed at least once?
+1
+What is an array?
+0
+Which operator is used to compare two values for equality?
+1
+7
+User
+ComputerComponents
+Administration
+5
+Which component performs the main calculations of a computer?
+0
+What is RAM used for?
+0
+Which component is responsible for displaying images?
+1
+What is the motherboard used for?
+1
+Which component provides power to the computer?
+1
+9
+UserNew
+ComputerComponents
+Administration
+5
+Which component performs the main calculations of a computer?
+1
+What is RAM used for?
+0
+Which component is responsible for displaying images?
+1
+What is the motherboard used for?
+1
+Which component provides power to the computer?
+1
+4
+UserNew
+ProceduralProgramming
+Programming
+5
+What is a function?
+0
+Which keyword is used to return a value from a function?
+1
+Which loop is executed at least once?
+0
+What is an array?
+0
+Which operator is used to compare two values for equality?
+1
+4
+Mukola
+OOP
+Programming
+5
+What is a class in C++?
+0
+Which access modifier allows access only inside a class?
+0
+What is an object?
+1
+What is inheritance?
+0
+Which symbol is used to access class members through an object?
+1
+7
+User
+Windows
+Administration
+5
+What is the purpose of Windows Control Panel?
+1
+Which tool is used to manage running processes?
+0
+What is the purpose of Windows Update?
+0
+Which file system is commonly used by modern Windows versions?
+1
+What is the purpose of Device Manager?
+1
+2
+User
+OOP
+Programming
+5
+What is a class in C++?
+0
+Which access modifier allows access only inside a class?
+1
+What is an object?
+0
+What is inheritance?
+0
+Which symbol is used to access class members through an object?
+0
+6
+User
+NewTest
+Test
+2
+2+2?
+1
+3+3
+0
+6
+SomeUser
+NewTest
+Test
+2
+2+2?
+1
+3+3
+0
+6
+SomeUser
+NewTest
+Test
+2
+2+2?
+1
+3+3
+0
+12
+SomeUser
+NewTest
+Test
+2
+2+2?
+1
+3+3
+1
+12
+SomeUser
+NewTest
+Test
+2
+2+2
+1
+dfsdf
+1
